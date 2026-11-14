@@ -24,3 +24,4 @@ for i in range(1,halfdiamrow):
         print(end=str(num))
         num=num+1
     print()
+
